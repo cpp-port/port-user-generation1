@@ -1,8 +1,8 @@
+[submodule "imgui"]
+	path = imgui
+	url = ../imgui.git
+	branch = main
 [submodule "redshift"]
 	path = redshift
 	url = ../redshift
-	branch = main
-[submodule "imgui"]
-	path = imgui
-	url = https://github.com/cpp-port/imgui.git
 	branch = main
