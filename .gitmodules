@@ -4,5 +4,5 @@
 	branch = main
 [submodule "redshift"]
 	path = redshift
-	url = ../redshift
+	url = https://github.com/cpp-port/redshift.git
 	branch = main
