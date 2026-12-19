@@ -4,5 +4,5 @@
 	branch = main
 [submodule "imgui"]
 	path = imgui
-	url = ../imgui
+	url = https://github.com/cpp-port/imgui.git
 	branch = main
